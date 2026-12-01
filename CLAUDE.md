@@ -65,7 +65,12 @@ tools/                  binários externos (fora do git): TwitchDownloaderCLI
 ## Acesso remoto e GitHub
 - `abrir-lab-remoto.cmd` (duplo clique) roda `claude remote-control --name "Laboratorio de Cortes"` nesta pasta.
   As sessões abertas pelo claude.ai/code ou pelo app Claude rodam neste PC, com D:, GPU e venv. O PC precisa
-  ficar ligado e a janela aberta. Numa sessão que já está aberta, `/rc` liga o acesso remoto.
+  ficar ligado e a janela aberta.
+- O Remote Control recusa endereço que não seja o da Anthropic, e o `settings.json` global aponta o Claude Code
+  para o proxy local do caveman (127.0.0.1:8787). Por isso o `.cmd` passa
+  `--settings %USERPROFILE%\.claude\remote-control-lab.json`, que devolve `ANTHROPIC_BASE_URL` para
+  `https://api.anthropic.com` só nas sessões remotas. Pelo mesmo motivo, `/rc` não funciona numa sessão comum.
+- Pela primeira vez neste PC: rodar `claude` uma vez nesta pasta e aceitar a confiança na pasta.
 - O código está no GitHub num repositório **privado** (`origin`). Vídeos, `DATA_DIR`, `.env`, venvs e o banco
   `server/data/` ficam fora do repositório (`.gitignore`). Não use sessão na nuvem (`claude --cloud`) para editar:
   lá não existem os dados, os modelos nem a GPU.
