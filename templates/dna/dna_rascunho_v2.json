@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "projeto": "LIVE_2026-11-21",
+    "canal": "Sr_Kasai",
+    "fonte_referencias": "Instagram @kasai_fv, REF01..REF11 (examples/INDICE_REFERENCIAS.txt)",
+    "material_lido": "medidas.json + transcricao de todas as 11; TODAS as folhas de REF01, REF02, REF03, REF06, REF10, REF11; 2 folhas de REF04 (01,03), REF05 (01,04), REF07 (01,06), REF08 (01,07); 3 folhas de REF09 (01,04,08); frames cheios REF01@4.0, REF03@10.7, REF08@7.6, REF10@14.4, REF11@20.1; frame cheio REF05@12.1 (ticket #2)",
+    "estilo_dominante": "9 de 11 refs seguem o mesmo pacote (legenda branca simples + cortes/punch-ins rapidos + b-roll literal + figurinhas com sombra roxa). REF02 e REF10 sao variantes tipograficas (ver legendas.variacao).",
+    "versao": "rascunho_v2 (corrige tickets #1 e #2 sobre dna_v1.json)"
+  },
+  "formato": {
+    "proporcao": "9:16",
+    "resolucao": "referencias em 720x1280 (download do Instagram); render final no padrao do laboratorio 1080x1920 mantendo as mesmas proporcoes relativas",
+    "fps": "30 (REF09 24 fps; REF08 29.97)",
+    "layout": "tela_cheia_rosto: webcam da live recortada e ampliada para preencher 100% do quadro 9:16, sem barras, sem split, sem fundo borrado. Rosto centralizado na horizontal; olhos entre 30% e 45% da altura (y ~385-575 px de 1280); boca/queixo acima da legenda. O jogo/tela da live NAO aparece como layout fixo; conteudo externo entra so como b-roll em tela cheia (ver graficos).",
+    "variacao_layout": "plano aberto 'overlay da live': o quadro mostra a moldura da stream com linha roxa (#8A2BE2 aprox.) a ~10% da altura (y~130) e outra a ~87% (y~1110), com a faixa vermelha de poltronas/cinema abaixo (87-100%) e parede desfocada acima (0-10%). Usado como plano 'recuado' entre punch-ins: REF01 (quase o video todo, folhas 01-04), REF09 @39, @44, @84-85. Nas outras refs nao aparece.",
+    "bordas_fundos_blur": "sem borda fixa. Fundo borrado (gaussian forte, escurecido ~40-50%) da propria webcam SO quando ha figurinha ou caixa de chat sobreposta (REF05 @2-4, REF10 @12-16, REF09 @1-5, REF02 @0-1).",
+    "evidencia": "REF03 folhas 01-04 (todas tela cheia rosto); REF06 folha 01; REF11 frame 20.1s; REF01 frame 4.0s (overlay roxo y~130/1110); REF09 folha 04 @44, folha 08 @84",
+    "confianca": "alta (tela_cheia_rosto); media (uso do plano aberto com overlay roxo: 2 de 11 refs)"
+  },
+  "duracao": {
+    "min_s": 21.78,
+    "max_s": 91.13,
+    "media_s": 52.1,
+    "mediana_s": 48.0,
+    "faixa_dominante_s": "40-50 (REF01, REF03, REF04, REF05, REF11); curtos 22-31 (REF02, REF06, REF10); longos 82-91 (REF07, REF08, REF09)",
+    "evidencia": "resumo_medidas.json",
+    "confianca": "alta"
+  },
+  "estrutura": {
+    "gancho": "frase_forte (dominante): o video abre direto na primeira frase da historia/tese, sem introducao, sem titulo, ja com legenda no frame 0. Variante texto_tela: pergunta do chat em caixa 'CHAT:' sobre a webcam borrada, digitada letra a letra, e a fala responde em seguida.",
+    "exemplos_gancho": [
+      "REF06 @0.0 'Eu acho que eu sou a pessoa mais trouxa do mundo' (frase_forte)",
+      "REF11 @0.0 'Uma vez eu tava voltando do shopping' (frase_forte/inicio de historia)",
+      "REF07 @0.0 'Estava eu, esses ultimos dias, no Oktoberfest' (frase_forte)",
+      "REF01 @0.0 'O, presta atencao...' (frase_forte)",
+      "REF09 @0-5 caixa 'CHAT: Kasai, me da uma dica boa para sair da vida de solteiro...' sobre webcam borrada (texto_tela)",
+      "REF02 @0-1 caixa 'CHAT: A tia da limpeza falou que me...' (texto_tela)"
+    ],
+    "duracao_gancho_s": 2.5,
+    "duracao_gancho_variacao": "frase_forte 1,9-5,4 s (primeira frase da transcricao); texto_tela 2-5,5 s (REF09 0-5.4, REF02 0-2)",
+    "desenvolvimento": "historia/raciocinio contado em sequencia, cada frase curta ilustrada: troca de plano a cada ~1,3-1,7 s (punch-in, b-roll literal ou figurinha).",
+    "final": "seco na punchline/reacao, sem CTA de seguir. Dominante: termina na ultima palavra ou numa reacao curta do streamer (reacao_final), as vezes com 1 frame/0,5-1 s de fade para preto. Sem tela final, sem logo.",
+    "exemplos_final": [
+      "REF11 @47 'sobreviveu' corte seco",
+      "REF05 @46-48 reacao 'Mano, eu nao fiz um Auao' em preto e branco (reacao_final)",
+      "REF10 @23-24 tela preta apos 'os comentarios'",
+      "REF01 @47 mapa escurece para preto",
+      "REF06 @30 legenda 'indecente' esmaecendo (fade out)",
+      "REF09 @88 corte seco em 'dialogar'"
+    ],
+    "evidencia": "transcricao.txt de todas; folhas REF06-01, REF11-01/04, REF07-01, REF09-01/08, REF10-02/03, REF01-04, REF05-04",
+    "confianca": "alta (gancho frase_forte sem intro); media (variante CHAT, 2-3 de 11); media (final seco/reacao, fade curto em 3 de 11)"
+  },
+  "ritmo": {
+    "cortes_por_min": 35.0,
+    "cortes_por_min_min": 22.8,
+    "cortes_por_min_max": 44.8,
+    "classificacao": "rapido (>15/min) em todas as 11",
+    "duracao_media_plano_s": 1.66,
+    "duracao_mediana_plano_s": 1.34,
+    "observacao_medida": "a contagem do PySceneDetect inclui punch-ins/troca de escala, b-roll e figurinhas; ou seja: algo muda na tela a cada ~1,3-1,7 s.",
+    "palavras_por_min": {
+      "media": 218.6,
+      "min": 118.5,
+      "max": 275.4
+    },
+    "remove_silencio": true,
+    "remove_silencio_detalhe": "maior pausa por ref: mediana 0,44 s (0,22 a 1,63). 4 pausas > 1 s somando as 11 refs (REF04 1x, 1,63 s; REF05 2x, ate 1,56 s; REF10 1x, 1,6 s). Maior pausa > 0,5 s em 5 de 11 refs (REF04 1,63; REF10 1,6; REF05 1,56; REF08 0,72; REF09 0,54). Alvo: mediana da maior pausa ~0,44 s; pausas > 0,5 s raras (ate ~0,7 s); > 1 s so pontual (no maximo 1-2 por video, em pausa dramatica/reacao).",
+    "remove_vicios": "parcial",
+    "remove_vicios_detalhe": "hesitacoes ('e...', 'hum') somem, mas bordoes de fala ficam ('ta?', 'mano', 'cara', 'ne', 'tipo'): REF01 'ta ligado?', REF04 'ta?', REF09 'mano'.",
+    "jump_cuts": "sim: corte dentro da mesma fala da webcam, quase sempre combinado com mudanca de escala (punch-in) para esconder o pulo.",
+    "evidencia": "resumo_medidas.json (todos os campos numericos); REF03 folhas 01-04",
+    "confianca": "alta",
+    "maior_pausa_s": {
+      "mediana": 0.44,
+      "min": 0.22,
+      "max": 1.63
+    }
+  },
+  "legendas": {
+    "fonte": "sans-serif semi-condensada, peso SemiBold/Bold, cantos retos (nao arredondada). Fonte livre mais parecida: Fira Sans SemiBold (alternativa: Fira Sans Condensed SemiBold).",
+    "tamanho": "altura da fonte ~3,5-4% da altura do quadro (~45-50 px em 1280; ~68-75 px em 1920). Bloco ocupa no maximo ~60% da largura.",
+    "cor": "#FFFFFF",
+    "cor_destaque": "nenhuma no estilo dominante (sem palavra-chave colorida). Excecao por LOCUTOR, nao por palavra: segundo locutor/convidado com contorno colorido (REF08 convidada: contorno roxo ~#5B2BD9; REF10 Cristina: contorno ciano ~#22C4E8, e o Kasai em contorno roxo ~#6A2BD9).",
+    "contorno": "contorno preto fino ~2-3 px (a 720 de largura) + sombra suave preta deslocada ~2 px para baixo, opacidade ~60%.",
+    "posicao": "centro horizontal; centro da legenda a ~77-78% da altura (y ~990-1000 de 1280). Faixa observada 76-82%.",
+    "linhas": "1 linha (dominante). REF04 usa 2 linhas com fonte menor (~3%).",
+    "palavras_por_tela": "1-3 (moda 2; maximo observado 4)",
+    "caixa_alta": false,
+    "caixa_detalhe": "caixa normal de frase: minusculas, maiuscula so no inicio de frase e nomes ('Kasai', 'Dumbo', 'Golden'). CAIXA ALTA so em palavra isolada de impacto rara (REF01 @44 'INTERESTELAR').",
+    "pontuacao_e_grafia": "mantem virgula e '?' quando ha; numeros em algarismos; dinheiro como '50 R$' (REF06 @4, @8); acentos as vezes omitidos (REF10). Texto pode condensar levemente a fala, mas segue a ordem das palavras.",
+    "animacao": "pop/entrada por bloco: cada bloco de 1-3 palavras entra no tempo da fala com escala pequena->100% (REF08 frame 7.6 mostra bloco ainda minusculo) e/ou desfoque->nitido (fantasma borrado visivel em REF03 @8, @14, @22; REF06 @0, @3; REF07 @2; REF11 @3). Sai seco quando entra o proximo. Nao e karaoke nem palavra por palavra com cor.",
+    "emojis": "nenhum emoji dentro da legenda. Emojis/memes so como figurinha (ver graficos).",
+    "comportamento_sobre_broll": "a legenda continua no mesmo lugar e estilo por cima de b-roll, ilustracoes e figurinhas.",
+    "variacao": [
+      "REF10: fonte arredondada heavy (similar Baloo 2 ExtraBold / Fredoka Bold), branca com contorno colorido grosso ~4-5 px (roxo Kasai, ciano convidada), mesma posicao ~77%.",
+      "REF02: tipografia cinetica multicolor (similar Poppins/Nunito Black): palavras empilhadas em cores diferentes (#7C5CFF, #FF8A5B, #F4F45A, #4CF07A, #FF4FB0, #5BE0E8), posicoes variadas, sobre fundo preto/card; caso unico.",
+      "REF04: 2 linhas, fonte menor."
+    ],
+    "evidencia": "REF03 frame 10.7s e folhas 01-04; REF11 frame 20.1s e folhas 01-04; REF06 folhas 01-03; REF01 frame 4.0s; REF05 folhas 01/04; REF07 folhas 01/06; REF09 folhas 01/04/08; REF08 frame 7.6s e folhas 01/07; REF10 frame 14.4s; REF02 folhas 01-02",
+    "confianca": "alta (cor branca, contorno preto fino, posicao ~77%, 1-3 palavras, caixa normal, sem emoji: 9 de 11); media (nome exato da fonte; animacao inferida de prints); baixa (cor por locutor: 2 refs)"
+  },
+  "movimento": {
+    "zoom_escala": "punch-in medio a forte: alterna o enquadramento da webcam entre ~100% (rosto ~45-55% da largura) e ~120-140% (rosto ~70-90% da largura, cabeca cortada no topo). Troca em corte seco, nao em zoom animado lento.",
+    "zoom_gatilho": "inicio de nova frase/bloco de legenda e palavras de enfase ou reacao (ex.: REF03 @3 'orelha de Dumbo', @17 'falhada'; REF05 @37-38 'deixa eu'). Usado tambem para esconder jump cut.",
+    "frequencia": "~5-6 mudancas de plano por 10 s no total (35 cortes/min medidos). Na webcam pura, ~1 punch-in a cada 2-3 s (ex.: REF03 0-12 s: ~5 escalas diferentes).",
+    "zoom_out_overlay": "recuo para o plano aberto com moldura roxa da live como respiro/reacao (REF09 @39, @44, @84; REF01).",
+    "tremidas": "raras: tremida/duplicacao curta (~0,3-0,5 s) em fala exagerada (REF01 @22 'Exatamente o sul', imagem dobrada); desfoque de movimento em zoom (REF04 @27).",
+    "transicoes": "corte seco (dominante). Ocasionais: dissolve curto ~0,3-0,5 s entre b-rolls (REF07 @8-9, REF11 @33, REF04 @10); estilhaco de vidro (REF07 @70, 1 ocorrencia); linhas de velocidade/flash vermelho em acao (REF11 @23-25).",
+    "evidencia": "REF03 folhas 01-04; REF05 folha 04; REF06 folhas 01-03; REF11 folhas 01-02; REF09 folhas 04/08; REF01 folha 02 @22; REF07 folhas 01/06",
+    "confianca": "alta (punch-ins frequentes em corte seco); media (escala estimada 120-140%); baixa (tremidas/transicoes especiais)"
+  },
+  "audio": {
+    "musica": "nao_identificado (sem acesso ao audio; transcricoes sem marcas [musica])",
+    "volume_musica": "nao_identificado",
+    "loudness_final": "-14 LUFS integrado (medido -14.1 a -14.7 em todas as 11)",
+    "sfx": [
+      {
+        "tipo": "nao_identificado",
+        "gatilho": "pistas visuais sugerem som de acao em REF11 @23-29 (carro com linhas de velocidade/flash vermelho) e REF07 @70 (estilhaco), mas nao confirmado sem audio"
+      }
+    ],
+    "voz": "fala do streamer sempre em primeiro plano; nenhuma pausa > 0,5 s na maioria",
+    "evidencia": "resumo_medidas.json (loudness); transcricao.txt de todas",
+    "confianca": "alta (loudness); musica e sfx nao_identificado"
+  },
+  "graficos": [
+    {
+      "tipo": "broll_literal_tela_cheia",
+      "regra": "quando a fala cita um lugar, filme, objeto, pessoa ou situacao, cortar para imagem/video correspondente em TELA CHEIA 9:16 (crop central), por 1-3 s, com a legenda por cima no mesmo estilo; volta para a webcam.",
+      "frequencia": "presente em 10 de 11 refs; de 0 a ~50% do tempo (REF01 e REF11 muito; REF03 quase nada)",
+      "evidencia": "REF01 @1, @8-11, @14-18, @24-38, @44-47 (cenas de Interestelar, neve, Gramado, mapa do Sul); REF07 @3-11 (logo Oktoberfest, festa, fantasiado); REF10 @4-10 (tatuagens); REF04 @11, @24-25; REF05 @11 (girafas); REF06 @14 (cachorro)",
+      "confianca": "alta"
+    },
+    {
+      "tipo": "figurinha_card_sombra_roxa",
+      "regra": "imagem/meme/emoji/reacao em card retangular (bordas retas, as vezes raio leve), centralizado na horizontal, centro entre 25% e 50% da altura, largura ~40-60% do quadro (290-430 px de 720). Sombra solida roxa (#6A1BE0 a #7B2FF7 aprox.) deslocada ~6-10 px para direita e para baixo. Enquanto o card esta na tela, a webcam ao fundo fica borrada e escurecida. Duracao 1-2 s (ate 3 s seguidos com troca de card). Entrada: pop.",
+      "frequencia": "~1 a cada 8-15 s nas refs que usam (REF01, REF03, REF05, REF07, REF09, REF10)",
+      "evidencia": "REF01 @4 (mapa 'Nao sou brasileiro, sou sulista'), @13 (capa 'O Sul e o meu pais' com confete), @18 (emoji com frio); REF03 @7 (tornado), @26-27 (produto); REF05 @2 (emoji de oculos), @3 (pinguim), @7 (pato 'porque nao eu?'); REF07 @66-67 (fotos P&B); REF09 @7, @37-38, @42 (BonziBuddy roxo recortado); REF10 frame 14.4s (anime com '?')",
+      "confianca": "alta"
+    },
+    {
+      "tipo": "mini_icone_ao_lado_do_rosto",
+      "regra": "figurinha pequena (~10-15% da largura) perto do elemento citado (ex.: perto da orelha), 1 s.",
+      "evidencia": "REF03 @3 (Dumbo junto a orelha)",
+      "confianca": "baixa (1 ocorrencia)"
+    },
+    {
+      "tipo": "avatar_chibi_do_kasai",
+      "regra": "o personagem-avatar loiro (franja loira, olhos verdes, gola alta preta) representa o Kasai nas historias ilustradas: recortado com contorno branco ~6-8 px, sobre cenario ilustrado plano (estilo irasutoya: predios azuis, casas, posto de gasolina), ao lado de personagens genericos. Ocupa ~35-50% da largura, metade inferior do quadro. Variante: silhueta preta do avatar de costas em primeiro plano (REF06 @6, @9; REF07 @68-69). Esmaecer/P&B para 'flashback' ou 'e se' (REF11 @34-37 balao de pensamento; @44-45 P&B).",
+      "arquivos_biblioteca": "D:/vod-clipper-assets/imagens/kasai/: o avatar do video e o mesmo personagem de 1CHIBI..7CHIBI.png, 1..9.png, KASAI*.png, *MAO.png. Semelhanca mais proxima: 2CHIBI.png (sorriso fechado, REF11 @5-10, @20-22) e 1CHIBI.png (boca aberta, REF04 @33). Nas refs ele aparece em traço mais simples e com contorno branco, entao o arquivo exato nao e confirmado. 'ORA' (1ORA/2ORA) e as versoes 'MAO' nao foram vistos nas folhas lidas.",
+      "evidencia": "REF11 folhas 01-04; REF04 folha 03 @31-33; REF06 folhas 01-02; REF07 folha 06 @68-69",
+      "confianca": "media"
+    },
+    {
+      "tipo": "caixa_chat",
+      "regra": "caixa cinza-escura semitransparente (~#2A2A2A, 80%), cantos levemente arredondados, largura ~85-90% do quadro, centro ~25-50% da altura; rotulo 'CHAT:' em vermelho (~#E0141E) + texto branco em fonte geometrica arredondada bold (similar Nunito/Quicksand Bold), animado letra a letra (digitacao); webcam ao fundo borrada e escurecida.",
+      "quando": "gancho (pergunta do chat que motiva o video) ou fala do chat citada no meio",
+      "evidencia": "REF09 @0-5; REF02 @0-1; REF05 @4",
+      "confianca": "media"
+    },
+    {
+      "tipo": "texto_tela_enfase",
+      "regra": "palavra-chave ou frase curta em texto grande fora da legenda, por ~1 s. Formas vistas: (a) palavra isolada no centro (~50% da altura), letras multicor com contorno (REF10 @10 'UTILIDADE'); (b) fonte pixel/estilizada em caixa (REF04 @8 'Voces_'); (c) rotulos desenhados na ilustracao (REF06 'CAIXA', 'CONTA: 30R$'); (d) texto grande cinetico no TOPO do quadro (centro ~5-10% da altura, largura ~85%), fonte condensada bold branca/cinza com rastro de movimento vertical (eco/motion trail) sobre b-roll; a legenda normal continua a ~77%.",
+      "evidencia": "REF10 @10; REF04 @8; REF06 @9-12, @17-18; REF05 frame 12.1s ('te apoia em' no topo com rastro) e folha 01 @11; mesmo texto em REF04 folha 03 @34 ('...te apoia e...', na parte de baixo)",
+      "confianca": "baixa. Obs. (d): o mesmo texto 'te apoia em' aparece em REF04 e REF05, entao pode vir embutido num clipe-meme reutilizado e nao ser texto criado pelo editor."
+    },
+    {
+      "tipo": "rabisco_quadro_branco",
+      "regra": "para explicar um raciocinio/esquema, cortar para tela de desenho (canvas branco ocupando ~70-100% do quadro, as vezes com borda escura da interface de desenho visivel) e mostrar o rabisco a mao sendo feito em tempo real: circulos coloridos (vermelho ~#D81E2A, amarelo ~#F2D21B, roxo ~#9B4FC8), linhas cinza ligando, setas/'?' a mao. Traço fino ~3-5 px. Alterna com a webcam a cada 1-3 s; legenda normal por cima.",
+      "quando": "explicacao passo a passo (etapas, caminho, comparacao)",
+      "evidencia": "REF09 @8-9 (canvas, bola vermelha sendo desenhada), @11, @36 (bola amarela + linha), @40-41 (linha + bola roxa), @47 (bola vermelha + '?' e seta roxa)",
+      "confianca": "media (1 ref, mas uso extenso e consistente nela)"
+    },
+    {
+      "tipo": "seta_desenhada_sobre_broll",
+      "regra": "seta vermelha (~#E3202B) em traço de pincel/marcador, curva, ~3-6% da largura de espessura, apontando para o detalhe citado no b-roll; entra com a fala e dura ~1 s.",
+      "evidencia": "REF01 @1 (seta vermelha apontando para o queixo/rosto no b-roll de Interestelar)",
+      "confianca": "baixa (1 ocorrencia)"
+    },
+    {
+      "tipo": "facecam_circular",
+      "regra": "rosto em circulo pequeno (~20% da largura) no canto superior direito sobre b-roll",
+      "evidencia": "REF04 @24",
+      "confianca": "baixa (1 ocorrencia)"
+    },
+    {
+      "tipo": "efeito_cor_punchline",
+      "regra": "preto e branco (dessaturacao total) por 1-2 s na reacao/punchline ou no comentario final",
+      "evidencia": "REF03 @15 (amigo), @33; REF05 @46-47 (final); REF11 @44-45",
+      "confianca": "media"
+    },
+    {
+      "tipo": "titulo_fixo",
+      "regra": "nao usar: nenhuma ref tem titulo fixo, barra de progresso, nome do streamer ou marca d'agua do editor",
+      "evidencia": "todas as folhas lidas",
+      "confianca": "alta"
+    }
+  ],
+  "cor": "sem filtro/LUT global; webcam com a cor original (tons frios/arroxeados da luz do quarto). B-roll mantem a cor da fonte. Unico tratamento recorrente: P&B pontual na punchline (ver graficos.efeito_cor_punchline). Evidencia: REF03, REF06, REF11 folhas. Confianca: media.",
+  "embalagem": {
+    "padrao_titulo": "nao ha titulo escrito no video (nenhuma ref abre com texto de titulo). Padrao de legenda do post no Instagram: nao_identificado.",
+    "hashtags": "nao_identificado",
+    "evidencia": "folha 01 de todas as refs lidas",
+    "confianca": "alta (sem titulo no video)"
+  },
+  "regras_de_ouro": [
+    "Webcam em tela cheia 9:16 com punch-ins em corte seco: algo muda na tela a cada ~1,5 s (35 cortes/min, faixa 23-45). Silencio enxuto: mediana da maior pausa 0,44 s; pausas > 0,5 s raras (ate ~0,7 s); > 1 s so pontual.",
+    "Legenda branca simples, fonte sans semi-condensada SemiBold (tipo Fira Sans), contorno preto fino + sombra leve, 1-3 palavras, caixa normal, centro a ~77% da altura, sem emoji e sem palavra colorida.",
+    "Ilustrar literalmente o que e dito: b-roll em tela cheia de 1-3 s (filme, lugar, objeto) com a legenda por cima.",
+    "Memes/reacoes como figurinha em card centralizado com sombra roxa solida deslocada, sobre a webcam borrada e escurecida, por 1-2 s.",
+    "Abrir direto na frase-tese/inicio da historia (ou na pergunta do chat em caixa 'CHAT:'), sem introducao nem titulo; fechar seco na punchline/reacao."
+  ],
+  "nao_identificado": [
+    "musica de fundo (existencia, estilo, volume)",
+    "efeitos sonoros (tipos e gatilhos), apenas pistas visuais em REF11 @23-29 e REF07 @70",
+    "tratamento de voz (EQ/compressao), so o loudness final -14 LUFS e conhecido",
+    "nome exato da fonte da legenda (descrita + sugestao livre: Fira Sans SemiBold)",
+    "curva/duracao exata da animacao de entrada da legenda (inferida de prints)",
+    "arquivo exato da biblioteca usado para o avatar chibi (semelhanca com 2CHIBI.png/1CHIBI.png, nao confirmada)",
+    "uso de 1ORA.png/2ORA.png e *MAO.png (nao vistos nas folhas lidas)",
+    "padrao de titulo/descricao do post e hashtags"
+  ]
+}

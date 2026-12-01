@@ -1,0 +1,55 @@
+{
+ "tipo": "gameplay",
+ "descricao": "A graça está no que acontece NA TELA do jogo (jogada, falha, bug, resultado); a fala comenta a ação. Inclui jogo de desenho/quiz na tela.",
+ "estilo": "Câmera em cima e jogo embaixo (split), a tela do jogo manda; no pico, zoom no jogo e/ou rosto em tela cheia; pouca legenda; o som do jogo é o fundo.",
+ "refs": [
+  "examples/REF08.mp4",
+  "examples/tipos/gameplay/REFT10_flakespower_dca0lmiz6TY.mp4",
+  "examples/tipos/gameplay/REFT11_clipsfrombrazuka_POnVYie62uo.mp4",
+  "examples/tipos/gameplay/REFT12_cortesdogaules_H4p_7a6Gamc.mp4",
+  "examples/tipos/gameplay/REFT13_piuzinho_GTXcPiJle98.mp4",
+  "examples/tipos/gameplay/REFT08_cortesdokaus_SDKCzO-ToKw.mp4"
+ ],
+ "analise": "examples/tipos/ANALISE_POR_TIPO.md",
+ "template": {
+  "layout": {
+   "modo": "split_tela_cam",
+   "altura_cam": 0.36,
+   "regra_tipo": "gameplay: câmera em cima (29-42% da altura nas refs) e o jogo inteiro embaixo"
+  },
+  "legendas": {
+   "posicao_y": 0.4,
+   "regra_tipo": "na emenda câmera/jogo, nunca em cima da jogada"
+  },
+  "ritmo": {
+   "pausa_max_s": 2.5,
+   "regra_tipo": "gameplay: pausas de 2-4,7 s são normais enquanto o jogo mostra a ação; cortar ali picota a jogada"
+  }
+ },
+ "diretor": {
+  "cena_ilustrada": "NÃO.",
+  "inserts": "a cada ~10 s: zoom no jogo, rosto em tela cheia no pico (layout do trecho), replay, card de texto ('MINUTOS DEPOIS'), CHAT com a piada do chat no fim, título curto só nos 5-7 s iniciais. Nunca card cobrindo o HUD ou a jogada.",
+  "memes": "0-2 nos canais de jogo; o Kasai (REF08, jogo com convidada) usa ~7/min, curtos (~1,2 s), nas reações dele.",
+  "musica": "opcional: o som do jogo é o fundo. Se usar, energética/hype (musicas/chiptune, trap, ação) a 18 dB abaixo da voz.",
+  "sfx": "~0,8 a cada 10 s (o jogo já tem som).",
+  "estrutura": [
+   "contexto do desafio em 1 frase/título (0-3 s)",
+   "tentativas/ação (split)",
+   "pico: zoom no jogo + rosto em tela cheia",
+   "resultado na tela + reação",
+   "fecho com o chat ou a resposta"
+  ],
+  "duracao_alvo_s": [
+   25,
+   60
+  ],
+  "gifs": "Regra 2026-11-25 (ESTUDO_GIFS.md, 52 memes + 59 literais em 19 refs do Kasai): o GIF é PONTUAÇÃO da fala, não cena. Entra ~0,15 s ANTES da palavra (use 'na_palavra' no card; o render ancora), dura ~1,2 s (máx. ~2,2), a fala e a legenda continuam por cima; som de meme só DEPOIS da palavra. Escolha pela ATITUDE da frase (pensando, sabichão/nerd, lamentando, questionando, se achando, desconfiado, surtando, implorando) ou por texto do meme que repete a fala; nunca 'pra preencher'. Rajada de 2-3 memes da mesma atitude em <3 s vale. ~45% dos memes e ~65% dos literais em TELA CHEIA. Nenhuma imagem estática em card (cliente: 'no lugar da imagem coloca um gif')."
+ },
+ "checagens": {
+  "cena_share_max": 0.0,
+  "memes_max": 6,
+  "estatica_max": 0,
+  "tela_cheia_max": 4,
+  "meme_dur_max_s": 2.2
+ }
+}

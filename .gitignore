@@ -1,0 +1,26 @@
+# segredos
+.env
+.env.*
+!.env.example
+
+# ambiente / ferramentas
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+tools/*
+!tools/README.md
+
+# vídeos e dados (ficam em DATA_DIR, fora do repo)
+examples/*
+!examples/.gitkeep
+*.mp4
+*.mkv
+*.wav
+*.sqlite
+*.sqlite-*
+*.db
+
+# configurações pessoais do Claude Code
+.claude/settings.local.json
+.pytest_tmp/

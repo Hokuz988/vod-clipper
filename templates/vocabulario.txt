@@ -1,0 +1,12 @@
+# Palavras e nomes que aparecem nas lives (o Whisper passa a esperá-los). Uma por linha.
+Kasai
+Sr_Kasai
+Chapéu Seletor
+Lufa-Lufa
+Sonserina
+Grifinória
+Corvinal
+Hogwarts
+DatenShi
+Daten
+LivePix

@@ -1,0 +1,64 @@
+{
+ "tipo": "historia",
+ "descricao": "Ele NARRA algo que aconteceu (com ele ou com alguém): tempo passado, personagens, lugar, 'uma vez', 'aí ela olhou e falou'. Inclui resposta ao chat que vira história.",
+ "estilo": "Rosto bem fechado no comentário + CENA ILUSTRADA (irasutoya + chibi do Kasai) quando ele narra ação, lugar ou fala de outra pessoa. É o estilo das histórias do feed do Kasai de out-nov (REF06, REF07, REF11) e da REF_CLAUDE_TESTE (pedido do cliente 2026-11-25: 'com história mantendo o tipo de edição das referências onde há história').",
+ "refs": [
+  "examples/REF_CLAUDE_TESTE.mp4",
+  "examples/REF11.mp4",
+  "examples/REF07.mp4",
+  "examples/REF06.mp4",
+  "examples/tipos/historia/REFT01_srkasai_o1FxUEZworo.mp4",
+  "examples/tipos/historia/REFT02_srkasai_sqwcS-_bghA.mp4"
+ ],
+ "analise": "examples/tipos/ANALISE_POR_TIPO.md",
+ "template": {
+  "movimento": {
+   "trocar_a_cada_s": [
+    1.8,
+    3.2
+   ],
+   "regra_tipo": "história: punch-in a cada ~2,7 s (refs 1,5-3,7); nas cenas o movimento vem dos elementos"
+  },
+  "legendas": {
+   "posicao_y": 0.79
+  }
+ },
+ "diretor": {
+  "cena_ilustrada": "SIM: ação, lugar, o que outra pessoa fez/falou, hipótese ('se a gente tivesse ido...'). Opinião e reação ficam no rosto. Cena de 1 a 6 s (mediana 2,3 s), algo muda a cada 1-1,5 s, alvo 40% do tempo (30-60%).",
+  "recursos": [
+   "chibi do Kasai + personagem irasutoya (plano e contraplano)",
+   "objeto com motion blur e linhas de velocidade",
+   "balão de pensamento em sépia para lembrança/hipótese",
+   "cena tingida de vermelho para perigo",
+   "ilustração P&B no fecho",
+   "placa/prop literal"
+  ],
+  "inserts": "algo novo fora do rosto a cada ~5 s: cena, b-roll literal, foto real com o nome, card com sombra roxa, CHAT que abre a história",
+  "memes": "1-3 por vídeo (refs: mediana 2, 1,8/min), na reação a um beat da história (setup/virada), curtos (~1 s); o resto é cena ilustrada (4,9/min, ~2,3 s cada) e literal em tela cheia (3,2/min).",
+  "musica": "contínua, troca na virada: leve/curiosa no setup (musicas/storytelling), tensão/suspense na escalada (musicas/tensao, suspense, Mistério), cômica ou triste no payoff (musicas/comedy, triste). Ver musicas/catalogo_musicas.json (tipos_de_corte: historia) e prefira risco_direitos 'baixo'.",
+  "sfx": "~1,5 a cada 10 s: 1 por troca de cena/entrada de prop (pop/whoosh/UI, sfx/Biblioteca 2026-11); som de meme só no punchline.",
+  "estrutura": [
+   "gancho 0-3 s (frase forte ou CHAT)",
+   "contexto: quem/onde/quando (cena de abertura)",
+   "escalada: ação em cenas que trocam a cada 1,5-3 s",
+   "virada/payoff: volta ao rosto fechado na reação, P&B ou meme",
+   "comentário final curto (<= 5 s) e corte seco"
+  ],
+  "duracao_alvo_s": [
+   30,
+   75
+  ],
+  "gifs": "Regra 2026-11-25 (ESTUDO_GIFS.md, 52 memes + 59 literais em 19 refs do Kasai): o GIF é PONTUAÇÃO da fala, não cena. Entra ~0,15 s ANTES da palavra (use 'na_palavra' no card; o render ancora), dura ~1,2 s (máx. ~2,2), a fala e a legenda continuam por cima; som de meme só DEPOIS da palavra. Escolha pela ATITUDE da frase (pensando, sabichão/nerd, lamentando, questionando, se achando, desconfiado, surtando, implorando) ou por texto do meme que repete a fala; nunca 'pra preencher'. Rajada de 2-3 memes da mesma atitude em <3 s vale. ~45% dos memes e ~65% dos literais em TELA CHEIA. Nenhuma imagem estática em card (cliente: 'no lugar da imagem coloca um gif')."
+ },
+ "checagens": {
+  "cena_share_min": 0.25,
+  "cena_share_max": 0.65,
+  "memes_max": 4,
+  "estatica_max": 0,
+  "tela_cheia_max": 5,
+  "insert_gap_max_s": 9,
+  "meme_dur_max_s": 2.2,
+  "literais_min_por_min": 1.5,
+  "abre_com_flash": true
+ }
+}
